@@ -1,0 +1,16 @@
+1
+2
+notes.txt 3
+Security is a process, not a product.
+A strong password protects the account.
+The process must be reviewed often.
+report.txt 2
+Every account needs a strong password!
+Review the security report.
+2 security
+2 password
+2 firewall
+4
+3 the
+2 the
+4
